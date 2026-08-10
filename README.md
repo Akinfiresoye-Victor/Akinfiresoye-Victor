@@ -61,7 +61,7 @@ I'm also exploring how to structure complex AI workflows where multiple agents c
 
 ## 📖 Learning Philosophy
 
-I don't just learn APIs—I learn *why* they work. When I study machine learning, I want to understand the mathematics, not just call `fit()` on a model. When I build with Django, I think about scalability, security, and maintainability. This depth is what separates writing code from engineering solutions.
+I don't just learn APIs I learn *why* they work. When I study machine learning, I want to understand the mathematics, not just call `fit()` on a model. When I build with Django, I think about scalability, security, and maintainability. This depth is what separates writing code from engineering solutions.
 
 ---
 
