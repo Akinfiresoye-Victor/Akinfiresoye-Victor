@@ -1,6 +1,6 @@
-# Victor Akinfiresoye
+# You're here! That means you're curious. I like that.
 
-**AI Engineering Enthusiast | Python Developer | Building at the intersection of Backend Systems and AI**
+**Victor Akinfiresoye** — AI Engineering Enthusiast | Python Developer | Building at the intersection of Backend Systems and AI
 
 I'm a Computer Science student at Elizade University (2024–2028) transitioning from full-stack backend development into AI engineering. My journey has taken me through building production Django/Flask systems, exploring socket programming, and diving deep into the foundations of machine learning and AI. Right now, I'm focused on **Retrieval Augmented Generation (RAG)** systems and multi-agent LLM pipelines—the practical intersection of AI and real-world applications.
 
