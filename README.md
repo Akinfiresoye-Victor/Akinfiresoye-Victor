@@ -19,7 +19,7 @@ I'm a Computer Science student at Elizade University (2024–2028) transitioning
 Build robust, scalable systems using Django and Flask. I understand database design, API architecture, and deployment patterns. I've worked with PostgreSQL and real-time systems using socket programming.
 
 **AI & Machine Learning** 
-I've moved beyond just knowing what neural networks are. I understand *how* they work—backpropagation, loss functions, optimization, the math behind training. I can articulate why overfitting happens and what regularization does. I'm learning how to apply these concepts through RAG systems.
+I've moved beyond just knowing what neural networks are. I understand *how* they work backpropagation, loss functions, optimization, the math behind training. I can articulate why overfitting happens and what regularization does. I'm learning how to apply these concepts through RAG systems.
 
 **RAG Systems** (Currently Learning)
 I'm building systems that help LLMs access external knowledge dynamically. Instead of relying only on training data, RAG allows models to fetch and process relevant documents, then generate responses based on that context. This is crucial for real-world applications where accuracy and data recency matter.
@@ -53,7 +53,7 @@ I'm building systems that help LLMs access external knowledge dynamically. Inste
 
 ## 🎯 Current Focus
 
-I'm deep into **RAG systems and multi-agent LLM pipelines**. The goal: build AI applications that are grounded, reliable, and actually useful. RAG fascinates me because it solves a real problem—LLMs hallucinate when they don't have access to facts. Retrieval + Generation = better AI.
+I'm deep into **RAG systems and multi-agent LLM pipelines**. The goal: build AI applications that are grounded, reliable, and actually useful. RAG fascinates me because it solves a real problem, LLMs hallucinate when they don't have access to facts. Retrieval + Generation = better AI.
 
 I'm also exploring how to structure complex AI workflows where multiple agents coordinate to solve problems, which ties into my broader goal of becoming an AI engineer who ships real systems.
 
