@@ -1,8 +1,8 @@
 # You're here! That means you're curious. I love that ❤.
 
-**Victor Akinfiresoye** - AI Engineering Enthusiast | Python Developer | Building at the intersection of Backend Systems and AI
+My name is **Victor Akinfiresoye** and I am - AI Engineering Enthusiast | Python Developer | Building at the intersection of Backend Systems and AI
 
-I'm a Computer Science student at Elizade University (2024–2028) transitioning from full-stack backend development into AI engineering. My journey has taken me through building production Django/Flask systems, exploring socket programming, and diving deep into the foundations of machine learning and AI. Right now, I'm focused on **Retrieval Augmented Generation (RAG)** systems and multi-agent LLM pipelines—the practical intersection of AI and real-world applications.
+I'm a Computer Science student at Elizade University (2024–2028) transitioning from full-stack backend development into AI engineering. My journey has taken me through building production Django/Flask systems, exploring socket programming, and diving deep into the foundations of machine learning and AI. Right now, I'm focused on **Retrieval Augmented Generation (RAG)** systems and multi-agent LLM pipelines the practical intersection of AI and real-world applications.
 
 ---
 
@@ -67,6 +67,6 @@ I don't just learn APIs—I learn *why* they work. When I study machine learning
 
 ## 👤 About Me
 
-I'm based in Lagos, Nigeria. I'm a student who's also a working developer—juggling coursework, freelance projects, and learning the latest in AI. I'm determined not just to understand technology, but to build things that matter. The intersection of AI and real-world problems excites me most.
+I'm based in Lagos, Nigeria. I'm a student who's also a working developer juggling coursework, freelance projects, and learning the latest in AI. I'm determined not just to understand technology, but to build things that matter. The intersection of AI and real-world problems excites me most.
 
-When I'm not coding, you'll find me thinking about system design, reading about emerging AI research, or debugging something that "should've worked. Who knows you might just be intrested in what I do"
+When I'm not coding, you'll find me thinking about system design, reading about emerging AI research, or debugging something that "should've worked". Who knows you might just be intrested in what I do.
