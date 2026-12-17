@@ -20,7 +20,7 @@
 
 I'm an AI engineer and a two-time founder, building from Akure, Ondo State, Nigeria while studying Computer Science.
 
-- **Estate Web** is my biggest project: a real estate platform I built from scratch and launched.
+- **Estate Web** is my biggest project: A complete real estate management platform built for companies, agents, customers and Landlords (https://estatewebng.com).
 - **ZenoLabs** is my second venture: a connected family of AI products that I'm finishing completely before I launch them.
 - **zai-agent-tools** is the Python package I released that both of them stand on.
 
